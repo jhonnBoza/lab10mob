@@ -1,0 +1,23 @@
+# Ignorar archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Ignorar archivos generados por Android Studio
+*.iml
+.idea/
+build/
+local.properties
+
+# Ignorar archivos compilados
+*.apk
+*.aar
+*.dex
+*.class
+
+# Ignorar archivos de Gradle
+.gradle/
+gradle-app.setting
+!gradle-wrapper.jar
+
+# Ignorar archivos de log
+*.log
