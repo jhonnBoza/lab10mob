@@ -166,7 +166,7 @@ La aplicación muestra una lista de usuarios en cards con:
 
 ## 👥 Autor
 
-Desarrollado como parte del laboratorio de Servicios Web en Android.
+jhnn Boza 
 
 
 
